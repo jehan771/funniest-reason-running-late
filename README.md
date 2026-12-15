@@ -20,3 +20,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/out node --experimental-strip-types main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+[![make.fun competition](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)
+[![make.fun rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/jehan771/funniest-reason-running-late/rank.svg)](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/jehan771/funniest-reason-running-late/rank.svg)
+[![make.fun reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/jehan771/funniest-reason-running-late/reward.svg)](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/jehan771/funniest-reason-running-late/reward.svg)
